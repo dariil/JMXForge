@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Generated JMeter files
+output/
+
+# Raw JMeter recordings
+input/
+
+# IDE settings
+.vscode/
+
+# Environment variables
+.env
+.env.*
